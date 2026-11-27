@@ -1,0 +1,32 @@
+# Celgrid MCP + Godot 4 Playable Starter (`celgrid-mcp-godot-starter`)
+
+A minimal, zero-mixel **Godot 4.3+** dungeon platformer pre-loaded with authentic 24x24 **Cryptbound** sprites, native `SpriteFrames` (`.tres`), and `AnimatedSprite2D` scenes (`.tscn`) exported directly from [Celgrid](https://celgrid.ai).
+
+## Play in 10 Seconds
+1. Open **Godot 4.3+** and click **Import** -> select `project.godot`.
+2. Press **F5** to launch `scenes/CryptboundDungeon.tscn`.
+3. Controls: `A/D` or `Left/Right` to move, `W` or `Space` to jump, `J` or `Enter` to attack.
+
+## Add New Matching Enemies or Bosses via Claude Code / Cursor
+1. Connect Celgrid's hosted MCP server (zero local dependencies):
+   ```bash
+   claude mcp add celgrid --transport http https://celgrid.ai/mcp
+   ```
+   Or via npm stdio bridge:
+   ```bash
+   claude mcp add celgrid -e CELGRID_API_KEY=cg_live_your_key -- npx -y celgrid-mcp
+   ```
+2. Ask your coding agent:
+   > "Using Celgrid MCP, generate a 24x24 side-view Cryptbound slime boss locked to the `apollo` palette with a 6-frame attack cycle, export its Godot 4 `animation.tres` and `sprite.tscn` into `assets/slime_boss/`, and instance it in `scenes/CryptboundDungeon.tscn`."
+
+## Why Every Pixel Stays Razor Sharp
+- Every sprite is an exact 24x24 (or 16x16 VFX) indexed integer matrix locked to the 16-color Dungeon Apollo palette with 0 semi-transparent alpha halo pixels.
+- `project.godot` enables `default_texture_filter=0` (Nearest), integer viewport scaling (`320x180` -> `1280x720`), and 2D pixel snapping out of the box.
+- Every exported `sprite.tscn` sets `texture_filter = 1` (Nearest) and bottom-center pivot offsets automatically.
+- Includes `.mcp.json`, `CLAUDE.md`, and `.cursor/rules/celgrid-pixel-art.mdc` so AI coding agents preserve grid and palette rules automatically.
+
+## Free Browser Pixel Editor
+Edit any sprite in this repo for free (no signup, 0 credits, free Godot `.tres`/`.tscn` `.zip` exports) at https://celgrid.ai/studio.
+
+## License
+MIT (see `LICENSE`).

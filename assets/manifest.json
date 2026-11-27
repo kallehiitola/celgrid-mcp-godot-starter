@@ -1,0 +1,92 @@
+{
+  "knight_walk": {
+    "id": "d0992123db1a",
+    "title": "Crypt Knight Walk",
+    "tag": "walk",
+    "width": 24,
+    "height": 24,
+    "frames": 6,
+    "fps": 9.0,
+    "colors": 12
+  },
+  "knight_jump": {
+    "id": "37af239e3389",
+    "title": "Crypt Knight Jump",
+    "tag": "jump",
+    "width": 24,
+    "height": 24,
+    "frames": 4,
+    "fps": 10.0,
+    "colors": 12
+  },
+  "knight_attack": {
+    "id": "9ff39b5dd667",
+    "title": "Crypt Knight Attack",
+    "tag": "attack",
+    "width": 24,
+    "height": 24,
+    "frames": 6,
+    "fps": 10.0,
+    "colors": 12
+  },
+  "skeleton": {
+    "id": "0ff52b40d9c4",
+    "title": "Skeleton Archer Volley",
+    "tag": "volley",
+    "width": 24,
+    "height": 24,
+    "frames": 6,
+    "fps": 9.0,
+    "colors": 16
+  },
+  "wraith": {
+    "id": "9f9b2d8bc975",
+    "title": "Crypt Shadow Wraith",
+    "tag": "float",
+    "width": 24,
+    "height": 24,
+    "frames": 4,
+    "fps": 7.0,
+    "colors": 16
+  },
+  "torch": {
+    "id": "12ae02d6fa0b",
+    "title": "Dungeon Torch Brazier",
+    "tag": "burn",
+    "width": 24,
+    "height": 24,
+    "frames": 4,
+    "fps": 8.0,
+    "colors": 16
+  },
+  "chest": {
+    "id": "da51a926ec1c",
+    "title": "Ironbound Mimic Chest",
+    "tag": "chatter",
+    "width": 24,
+    "height": 24,
+    "frames": 4,
+    "fps": 7.0,
+    "colors": 16
+  },
+  "potion": {
+    "id": "39795adc883f",
+    "title": "Ruby Health Potion",
+    "tag": "idle",
+    "width": 24,
+    "height": 24,
+    "frames": 4,
+    "fps": 6.0,
+    "colors": 16
+  },
+  "sparks": {
+    "id": "a380ff5eb3a4",
+    "title": "Combat Impact Sparks",
+    "tag": "burst",
+    "width": 16,
+    "height": 16,
+    "frames": 4,
+    "fps": 14.0,
+    "colors": 8
+  }
+}
