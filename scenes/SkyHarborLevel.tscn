@@ -31,7 +31,7 @@ texture = ExtResource("3_bg")
 centered = false
 
 [node name="Sails" parent="." instance=ExtResource("5_sails")]
-position = Vector2(168, 60)
+position = Vector2(158, 57)
 
 [node name="LampLit" type="Sprite2D" parent="."]
 texture = ExtResource("4_lamp")
@@ -59,7 +59,7 @@ position = Vector2(48.5, 162)
 shape = SubResource("terrace")
 
 [node name="PadTop" type="StaticBody2D" parent="."]
-position = Vector2(104, 226)
+position = Vector2(104, 221)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PadTop"]
 shape = SubResource("pad")
@@ -74,7 +74,7 @@ sprite_frames = ExtResource("9_hero_frames")
 animation = &"idle"
 autoplay = "idle"
 centered = false
-offset = Vector2(-26, -80)
+offset = Vector2(-28, -78)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hero"]
 position = Vector2(0, -30)

@@ -76,7 +76,8 @@ func _demo_step() -> float:
 		4:
 			# Rise clear of the terrace edge before drifting left over it.
 			if not is_on_floor():
-				return -1.0 if position.y < 150.0 else 0.0
+				# Land in the clear gap between the lantern post and the pennant mast.
+				return -1.0 if position.y < 150.0 and position.x > 82.0 else 0.0
 			if _stage_t > 0.2:
 				_next()
 		5:
@@ -122,7 +123,8 @@ func _update_anim(dir: float, delta: float) -> void:
 
 
 func _play(name: StringName) -> void:
-	# Every Celgrid export puts the foot baseline on the origin; the jump sheet is taller, so its offset differs.
-	anim.offset = Vector2(-26, -87) if name == &"jump" else Vector2(-26, -80)
+	# Celgrid exports put the foot baseline at the bottom centre of each frame; sheets differ in size (a jump is taller).
+	var size := anim.sprite_frames.get_frame_texture(name, 0).get_size()
+	anim.offset = Vector2(-floorf(size.x / 2.0), -size.y)
 	if anim.animation != name or not anim.is_playing():
 		anim.play(name)
