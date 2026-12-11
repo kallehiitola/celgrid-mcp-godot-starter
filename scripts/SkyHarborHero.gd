@@ -91,8 +91,8 @@ func _demo_step() -> float:
 			if _stage_t > 1.6:
 				_next()
 		7:
-			# Step out to the gap between the lantern post and the pennant mast, against open sky, and face the harbour.
-			if position.x < 80.0:
+			# Step out to the clearest stretch of the terrace (fewest posts and rails behind him) and face the harbour.
+			if position.x < 74.0:
 				return 1.0
 			_next()
 	return 0.0

@@ -41,7 +41,7 @@ centered = false
 position = Vector2(125, 158)
 
 [node name="Lantern" parent="." instance=ExtResource("7_lantern")]
-position = Vector2(76, 158)
+position = Vector2(64, 251)
 
 [node name="SpringPad" parent="." instance=ExtResource("8_pad")]
 position = Vector2(104, 251)
