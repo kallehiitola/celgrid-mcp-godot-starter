@@ -1,0 +1,88 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/SunkenRuinsHero.gd" id="1_hero_script"]
+[ext_resource type="SpriteFrames" path="res://assets/sunken_ruins/hero/hero_frames.tres" id="2_hero_frames"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/background_water/sprite.tscn" id="3_bg_water"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/banner/sprite.tscn" id="4_banner"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/chest/sprite.tscn" id="5_chest"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/torch/sprite.tscn" id="6_torch"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/crystal/sprite.tscn" id="7_crystal"]
+[ext_resource type="PackedScene" path="res://assets/sunken_ruins/step_platform/sprite.tscn" id="8_step"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lower_ledge"]
+size = Vector2(120, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_middle_bridge"]
+size = Vector2(180, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_step"]
+size = Vector2(44, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hero"]
+size = Vector2(14, 34)
+
+[node name="SunkenRuinsLevel" type="Node2D"]
+texture_filter = 1
+
+[node name="BackgroundWater" parent="." instance=ExtResource("3_bg_water")]
+position = Vector2(90, 160)
+
+[node name="LowerRightLedge" type="StaticBody2D" parent="."]
+position = Vector2(120, 256)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LowerRightLedge"]
+shape = SubResource("RectangleShape2D_lower_ledge")
+
+[node name="MiddleBridge" type="StaticBody2D" parent="."]
+position = Vector2(90, 162)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MiddleBridge"]
+shape = SubResource("RectangleShape2D_middle_bridge")
+one_way_collision = true
+
+[node name="StepPlatformBody" type="StaticBody2D" parent="."]
+position = Vector2(94, 205)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StepPlatformBody"]
+shape = SubResource("RectangleShape2D_step")
+one_way_collision = true
+
+[node name="StepPlatformSprite" parent="." instance=ExtResource("8_step")]
+position = Vector2(94, 228)
+
+[node name="Banner" parent="." instance=ExtResource("4_banner")]
+position = Vector2(22, 79)
+
+[node name="TorchLowerLeft" parent="." instance=ExtResource("6_torch")]
+position = Vector2(12, 216)
+
+[node name="TorchMiddle" parent="." instance=ExtResource("6_torch")]
+position = Vector2(98, 155)
+
+[node name="Chest" parent="." instance=ExtResource("5_chest")]
+position = Vector2(54, 155)
+
+[node name="CrystalUpperRight" parent="." instance=ExtResource("7_crystal")]
+position = Vector2(162, 114)
+
+[node name="CrystalLowerRight" parent="." instance=ExtResource("7_crystal")]
+position = Vector2(168, 224)
+
+[node name="Hero" type="CharacterBody2D" parent="."]
+position = Vector2(142, 226)
+script = ExtResource("1_hero_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hero"]
+shape = SubResource("RectangleShape2D_hero")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Hero"]
+texture_filter = 1
+position = Vector2(0, 17)
+sprite_frames = ExtResource("2_hero_frames")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-24, -50)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(90, 160)
