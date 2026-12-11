@@ -10,6 +10,8 @@ const HOP_VELOCITY := -190.0
 const LAUNCH_VELOCITY := -305.0
 const GRAVITY := 460.0
 const BEACON_X := 46.0
+# Written by the asset sync from each animation's Celgrid Godot export.
+const OFFSETS := {&"idle": Vector2(-24, -55), &"walk": Vector2(-24, -55), &"jump": Vector2(-24, -55)}
 
 @export var auto_demo: bool = true
 
@@ -89,8 +91,8 @@ func _demo_step() -> float:
 			if _stage_t > 1.6:
 				_next()
 		7:
-			# Turn to face the harbour, one step clear of the beacon and the lantern post.
-			if position.x < 50.0:
+			# Step out to the gap between the lantern post and the pennant mast, against open sky, and face the harbour.
+			if position.x < 80.0:
 				return 1.0
 			_next()
 	return 0.0
@@ -123,8 +125,7 @@ func _update_anim(dir: float, delta: float) -> void:
 
 
 func _play(name: StringName) -> void:
-	# Celgrid exports put the foot baseline at the bottom centre of each frame; sheets differ in size (a jump is taller).
-	var size := anim.sprite_frames.get_frame_texture(name, 0).get_size()
-	anim.offset = Vector2(-floorf(size.x / 2.0), -size.y)
+	# Each Celgrid export's own foot-baseline pivot (sprite.tscn offset); the sheet height is not the baseline.
+	anim.offset = OFFSETS[name]
 	if anim.animation != name or not anim.is_playing():
 		anim.play(name)
