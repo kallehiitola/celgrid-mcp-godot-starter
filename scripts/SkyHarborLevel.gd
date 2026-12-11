@@ -6,6 +6,10 @@ extends Node2D
 
 
 func _ready() -> void:
+	# The level is a 180x320 phone-shaped scene; the project's default viewport is the landscape Cryptbound one.
+	get_tree().root.content_scale_size = Vector2i(180, 320)
+	if DisplayServer.get_name() != "headless":
+		get_window().size = Vector2i(540, 960)
 	lamp.modulate.a = 0.0
 	$Hero.reached_beacon.connect(_light_beacon)
 

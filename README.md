@@ -4,7 +4,7 @@ A minimal, zero-mixel **Godot 4.3+** dungeon platformer pre-loaded with authenti
 
 ## Play in 10 Seconds
 1. Open **Godot 4.3+** and click **Import** -> select `project.godot`.
-2. Press **F5** to launch `scenes/CryptboundDungeon.tscn`.
+2. Press **F5** to launch `scenes/SkyHarborLevel.tscn`, a whole level made with Celgrid MCP (see below). The Cryptbound dungeon is in `scenes/CryptboundDungeon.tscn`: open it and press **F6**.
 3. Controls: `A/D` or `Left/Right` to move, `W` or `Space` to jump, `J` or `Enter` to attack.
 
 ## Sky Harbor: a whole level made with Celgrid

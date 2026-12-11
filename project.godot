@@ -5,8 +5,8 @@ config_version=5
 
 [application]
 
-config/name="Celgrid Cryptbound Godot 4 Starter"
-run/main_scene="res://scenes/CryptboundDungeon.tscn"
+config/name="Celgrid Godot 4 Starter"
+run/main_scene="res://scenes/SkyHarborLevel.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 
 [display]
