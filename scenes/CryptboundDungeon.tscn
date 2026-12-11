@@ -9,51 +9,53 @@
 [ext_resource type="PackedScene" path="res://assets/potion/sprite.tscn" id="7_potion"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
-size = Vector2(320, 24)
+size = Vector2(480, 42)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
-size = Vector2(12, 20)
+size = Vector2(28, 56)
 
 [node name="CryptboundDungeon" type="Node2D"]
 texture_filter = 1
 
 [node name="Background" type="ColorRect" parent="."]
-offset_right = 320.0
-offset_bottom = 180.0
+offset_right = 480.0
+offset_bottom = 270.0
 color = Color(0.0627451, 0.0705882, 0.109804, 1)
 
 [node name="FloorVisual" type="ColorRect" parent="."]
-offset_top = 144.0
-offset_right = 320.0
-offset_bottom = 180.0
+offset_top = 228.0
+offset_right = 480.0
+offset_bottom = 270.0
 color = Color(0.145098, 0.156863, 0.215686, 1)
 
 [node name="FloorBody" type="StaticBody2D" parent="."]
-position = Vector2(160, 156)
+position = Vector2(240, 249)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FloorBody"]
 shape = SubResource("RectangleShape2D_floor")
 
 [node name="TorchLeft" parent="." instance=ExtResource("3_torch")]
-position = Vector2(46, 144)
+position = Vector2(48, 228)
 
 [node name="TorchRight" parent="." instance=ExtResource("3_torch")]
-position = Vector2(274, 144)
+position = Vector2(432, 228)
 
 [node name="Chest" parent="." instance=ExtResource("4_chest")]
-position = Vector2(118, 144)
+position = Vector2(204, 228)
 
 [node name="Potion" parent="." instance=ExtResource("7_potion")]
-position = Vector2(146, 144)
+position = Vector2(268, 228)
 
 [node name="SkeletonArcher" parent="." instance=ExtResource("5_skeleton")]
-position = Vector2(236, 144)
+position = Vector2(362, 228)
+flip_h = true
 
 [node name="ShadowWraith" parent="." instance=ExtResource("6_wraith")]
-position = Vector2(210, 108)
+position = Vector2(308, 138)
+flip_h = true
 
 [node name="Player" type="CharacterBody2D" parent="."]
-position = Vector2(76, 134)
+position = Vector2(124, 200)
 script = ExtResource("1_player_script")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
@@ -61,10 +63,12 @@ shape = SubResource("RectangleShape2D_player")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
 texture_filter = 1
-position = Vector2(0, -2)
+position = Vector2(0, 28)
 sprite_frames = ExtResource("2_knight_frames")
 animation = &"walk"
 autoplay = "walk"
+centered = false
+offset = Vector2(-32, -82)
 
 [node name="Camera2D" type="Camera2D" parent="."]
-position = Vector2(160, 90)
+position = Vector2(240, 135)

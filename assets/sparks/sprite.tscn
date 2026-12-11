@@ -8,4 +8,4 @@ sprite_frames = ExtResource("frames")
 animation = &"burst"
 autoplay = "burst"
 centered = false
-offset = Vector2(-8, -15)
+offset = Vector2(-8, -8)

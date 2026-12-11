@@ -1,5 +1,5 @@
 ; Engine configuration file for Godot 4.3+
-; Crisp 1:1 indexed pixel art setup (320x180 viewport scaled 4x integer to 1280x720)
+; Crisp 1:1 indexed pixel art setup (480x270 viewport scaled 3x integer to 1440x810)
 
 config_version=5
 
@@ -11,10 +11,10 @@ config/features=PackedStringArray("4.3", "GL Compatibility")
 
 [display]
 
-window/size/viewport_width=320
-window/size/viewport_height=180
-window/size/window_width_override=1280
-window/size/window_height_override=720
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=1440
+window/size/window_height_override=810
 window/stretch/mode="viewport"
 window/stretch/aspect="keep"
 window/stretch/scale_mode="integer"

@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
-const MOVE_SPEED := 72.0
-const JUMP_VELOCITY := -195.0
-const GRAVITY := 580.0
+const MOVE_SPEED := 148.0
+const JUMP_VELOCITY := -320.0
+const GRAVITY := 880.0
 
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 var is_attacking: bool = false

@@ -6,98 +6,98 @@
 
 [sub_resource type="AtlasTexture" id="knight_walk_0"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(0, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(0, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_walk_1"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(24, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(64, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_walk_2"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(48, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(128, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_walk_3"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(72, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(192, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_walk_4"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(96, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(256, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_walk_5"]
 atlas = ExtResource("knight_walk_sheet")
-region = Rect2(120, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(320, 0, 64, 64)
+margin = Rect2(0, 19, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_jump_0"]
 atlas = ExtResource("knight_jump_sheet")
-region = Rect2(0, 0, 24, 24)
+region = Rect2(0, 0, 64, 84)
 margin = Rect2(0, 0, 0, 0)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_jump_1"]
 atlas = ExtResource("knight_jump_sheet")
-region = Rect2(24, 0, 24, 24)
+region = Rect2(64, 0, 64, 84)
 margin = Rect2(0, 0, 0, 0)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_jump_2"]
 atlas = ExtResource("knight_jump_sheet")
-region = Rect2(48, 0, 24, 24)
+region = Rect2(128, 0, 64, 84)
 margin = Rect2(0, 0, 0, 0)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_jump_3"]
 atlas = ExtResource("knight_jump_sheet")
-region = Rect2(72, 0, 24, 24)
+region = Rect2(192, 0, 64, 84)
 margin = Rect2(0, 0, 0, 0)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_0"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(0, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(0, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_1"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(24, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(64, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_2"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(48, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(128, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_3"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(72, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(192, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_4"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(96, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(256, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [sub_resource type="AtlasTexture" id="knight_attack_5"]
 atlas = ExtResource("knight_attack_sheet")
-region = Rect2(120, 0, 24, 24)
-margin = Rect2(0, 0, 0, 0)
+region = Rect2(320, 0, 64, 64)
+margin = Rect2(0, 20, 0, 20)
 filter_clip = true
 
 [resource]
