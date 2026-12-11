@@ -7,6 +7,9 @@ A minimal, zero-mixel **Godot 4.3+** dungeon platformer pre-loaded with authenti
 2. Press **F5** to launch `scenes/CryptboundDungeon.tscn`.
 3. Controls: `A/D` or `Left/Right` to move, `W` or `Space` to jump, `J` or `Enter` to attack.
 
+## Sky Harbor: a whole level made with Celgrid
+`scenes/SkyHarborLevel.tscn` (180x320, record or play at 6x for 1080x1920) is an original level built entirely through Celgrid MCP: one `generation_mode: "scene"` concept, `scene_edit: "clear_background"` for the playable backdrop, `scene_edit: "isolate_props"` for the engineer and props, `celgrid_auto_slice` with `pad` to cut them out, `celgrid_generate` animations for the engineer (idle, walk, jump), lantern and pennant, and `celgrid_spin` for the windmill sails. Every sprite sheet and offset is Celgrid's own `celgrid_export` Godot pack (only the resource paths were made absolute, and the three engineer sheets share one `hero_frames.tres`); the lit beacon is the concept's own lamp pixels. The foot-baseline pivots put boots and bases flush on the decks. Open the scene and press F6: the engineer hops onto the spring pad, launches to the lighthouse terrace and lights the beacon. Set `auto_demo` off on the Hero node to play it yourself.
+
 ## Add New Matching Enemies or Bosses via Claude Code / Cursor
 1. Connect Celgrid's hosted MCP server (zero local dependencies):
    ```bash

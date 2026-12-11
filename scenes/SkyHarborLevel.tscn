@@ -1,0 +1,81 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/SkyHarborLevel.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/SkyHarborHero.gd" id="2_hero"]
+[ext_resource type="Texture2D" path="res://assets/sky_harbor/background.png" id="3_bg"]
+[ext_resource type="Texture2D" path="res://assets/sky_harbor/lamp_lit.png" id="4_lamp"]
+[ext_resource type="PackedScene" path="res://assets/sky_harbor/sails/sprite.tscn" id="5_sails"]
+[ext_resource type="PackedScene" path="res://assets/sky_harbor/pennant/sprite.tscn" id="6_pennant"]
+[ext_resource type="PackedScene" path="res://assets/sky_harbor/lantern/sprite.tscn" id="7_lantern"]
+[ext_resource type="PackedScene" path="res://assets/sky_harbor/spring_pad/sprite.tscn" id="8_pad"]
+[ext_resource type="SpriteFrames" path="res://assets/sky_harbor/hero/hero_frames.tres" id="9_hero_frames"]
+
+[sub_resource type="RectangleShape2D" id="wharf"]
+size = Vector2(130, 8)
+
+[sub_resource type="RectangleShape2D" id="terrace"]
+size = Vector2(97, 8)
+
+[sub_resource type="RectangleShape2D" id="pad"]
+size = Vector2(30, 4)
+
+[sub_resource type="RectangleShape2D" id="hero"]
+size = Vector2(12, 60)
+
+[node name="SkyHarborLevel" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_level")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("3_bg")
+centered = false
+
+[node name="Sails" parent="." instance=ExtResource("5_sails")]
+position = Vector2(168, 60)
+
+[node name="LampLit" type="Sprite2D" parent="."]
+texture = ExtResource("4_lamp")
+centered = false
+
+[node name="Pennant" parent="." instance=ExtResource("6_pennant")]
+position = Vector2(120, 158)
+
+[node name="Lantern" parent="." instance=ExtResource("7_lantern")]
+position = Vector2(67, 158)
+
+[node name="SpringPad" parent="." instance=ExtResource("8_pad")]
+position = Vector2(104, 251)
+
+[node name="Wharf" type="StaticBody2D" parent="."]
+position = Vector2(115, 255)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wharf"]
+shape = SubResource("wharf")
+
+[node name="Terrace" type="StaticBody2D" parent="."]
+position = Vector2(48.5, 162)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrace"]
+shape = SubResource("terrace")
+
+[node name="PadTop" type="StaticBody2D" parent="."]
+position = Vector2(104, 226)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PadTop"]
+shape = SubResource("pad")
+one_way_collision = true
+
+[node name="Hero" type="CharacterBody2D" parent="."]
+position = Vector2(150, 251)
+script = ExtResource("2_hero")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Hero"]
+sprite_frames = ExtResource("9_hero_frames")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-26, -80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hero"]
+position = Vector2(0, -30)
+shape = SubResource("hero")
