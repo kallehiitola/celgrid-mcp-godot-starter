@@ -88,7 +88,8 @@ func _demo_step() -> float:
 			if _stage_t > 1.6:
 				_next()
 		7:
-			if position.x < 80.0:
+			# Turn to face the harbour, one step clear of the beacon and the lantern post.
+			if position.x < 50.0:
 				return 1.0
 			_next()
 	return 0.0

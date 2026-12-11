@@ -38,10 +38,10 @@ texture = ExtResource("4_lamp")
 centered = false
 
 [node name="Pennant" parent="." instance=ExtResource("6_pennant")]
-position = Vector2(120, 158)
+position = Vector2(125, 158)
 
 [node name="Lantern" parent="." instance=ExtResource("7_lantern")]
-position = Vector2(67, 158)
+position = Vector2(76, 158)
 
 [node name="SpringPad" parent="." instance=ExtResource("8_pad")]
 position = Vector2(104, 251)
