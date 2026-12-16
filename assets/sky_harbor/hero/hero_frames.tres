@@ -83,6 +83,126 @@ atlas = ExtResource("walk")
 region = Rect2(336, 0, 48, 56)
 filter_clip = true
 
+[sub_resource type="AtlasTexture" id="walk8"]
+atlas = ExtResource("walk")
+region = Rect2(384, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk9"]
+atlas = ExtResource("walk")
+region = Rect2(432, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk10"]
+atlas = ExtResource("walk")
+region = Rect2(480, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk11"]
+atlas = ExtResource("walk")
+region = Rect2(528, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk12"]
+atlas = ExtResource("walk")
+region = Rect2(576, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk13"]
+atlas = ExtResource("walk")
+region = Rect2(624, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk14"]
+atlas = ExtResource("walk")
+region = Rect2(672, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk15"]
+atlas = ExtResource("walk")
+region = Rect2(720, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk16"]
+atlas = ExtResource("walk")
+region = Rect2(768, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk17"]
+atlas = ExtResource("walk")
+region = Rect2(816, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk18"]
+atlas = ExtResource("walk")
+region = Rect2(864, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk19"]
+atlas = ExtResource("walk")
+region = Rect2(912, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk20"]
+atlas = ExtResource("walk")
+region = Rect2(960, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk21"]
+atlas = ExtResource("walk")
+region = Rect2(1008, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk22"]
+atlas = ExtResource("walk")
+region = Rect2(1056, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk23"]
+atlas = ExtResource("walk")
+region = Rect2(1104, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk24"]
+atlas = ExtResource("walk")
+region = Rect2(1152, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk25"]
+atlas = ExtResource("walk")
+region = Rect2(1200, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk26"]
+atlas = ExtResource("walk")
+region = Rect2(1248, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk27"]
+atlas = ExtResource("walk")
+region = Rect2(1296, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk28"]
+atlas = ExtResource("walk")
+region = Rect2(1344, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk29"]
+atlas = ExtResource("walk")
+region = Rect2(1392, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk30"]
+atlas = ExtResource("walk")
+region = Rect2(1440, 0, 48, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="walk31"]
+atlas = ExtResource("walk")
+region = Rect2(1488, 0, 48, 56)
+filter_clip = true
+
 [sub_resource type="AtlasTexture" id="jump0"]
 atlas = ExtResource("jump")
 region = Rect2(0, 0, 48, 56)
@@ -124,4 +244,4 @@ region = Rect2(336, 0, 48, 56)
 filter_clip = true
 
 [resource]
-animations = [{"frames": [{"duration": 1.0, "texture": SubResource("idle0")}, {"duration": 1.0, "texture": SubResource("idle1")}, {"duration": 1.0, "texture": SubResource("idle2")}, {"duration": 1.0, "texture": SubResource("idle3")}, {"duration": 1.0, "texture": SubResource("idle4")}, {"duration": 1.0, "texture": SubResource("idle5")}, {"duration": 1.0, "texture": SubResource("idle6")}, {"duration": 1.0, "texture": SubResource("idle7")}], "loop": true, "name": &"idle", "speed": 6.0}, {"frames": [{"duration": 1.0, "texture": SubResource("walk0")}, {"duration": 1.0, "texture": SubResource("walk1")}, {"duration": 1.0, "texture": SubResource("walk2")}, {"duration": 1.0, "texture": SubResource("walk3")}, {"duration": 1.0, "texture": SubResource("walk4")}, {"duration": 1.0, "texture": SubResource("walk5")}, {"duration": 1.0, "texture": SubResource("walk6")}, {"duration": 1.0, "texture": SubResource("walk7")}], "loop": true, "name": &"walk", "speed": 10.0}, {"frames": [{"duration": 1.0, "texture": SubResource("jump0")}, {"duration": 1.0, "texture": SubResource("jump1")}, {"duration": 1.0, "texture": SubResource("jump2")}, {"duration": 1.0, "texture": SubResource("jump3")}, {"duration": 1.0, "texture": SubResource("jump4")}, {"duration": 1.0, "texture": SubResource("jump5")}, {"duration": 1.0, "texture": SubResource("jump6")}, {"duration": 1.0, "texture": SubResource("jump7")}], "loop": false, "name": &"jump", "speed": 10.0}]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("idle0")}, {"duration": 1.0, "texture": SubResource("idle1")}, {"duration": 1.0, "texture": SubResource("idle2")}, {"duration": 1.0, "texture": SubResource("idle3")}, {"duration": 1.0, "texture": SubResource("idle4")}, {"duration": 1.0, "texture": SubResource("idle5")}, {"duration": 1.0, "texture": SubResource("idle6")}, {"duration": 1.0, "texture": SubResource("idle7")}], "loop": true, "name": &"idle", "speed": 6.0}, {"frames": [{"duration": 1.0, "texture": SubResource("walk0")}, {"duration": 1.0, "texture": SubResource("walk1")}, {"duration": 1.0, "texture": SubResource("walk2")}, {"duration": 1.0, "texture": SubResource("walk3")}, {"duration": 1.0, "texture": SubResource("walk4")}, {"duration": 1.0, "texture": SubResource("walk5")}, {"duration": 1.0, "texture": SubResource("walk6")}, {"duration": 1.0, "texture": SubResource("walk7")}, {"duration": 1.0, "texture": SubResource("walk8")}, {"duration": 1.0, "texture": SubResource("walk9")}, {"duration": 1.0, "texture": SubResource("walk10")}, {"duration": 1.0, "texture": SubResource("walk11")}, {"duration": 1.0, "texture": SubResource("walk12")}, {"duration": 1.0, "texture": SubResource("walk13")}, {"duration": 1.0, "texture": SubResource("walk14")}, {"duration": 1.0, "texture": SubResource("walk15")}, {"duration": 1.0, "texture": SubResource("walk16")}, {"duration": 1.0, "texture": SubResource("walk17")}, {"duration": 1.0, "texture": SubResource("walk18")}, {"duration": 1.0, "texture": SubResource("walk19")}, {"duration": 1.0, "texture": SubResource("walk20")}, {"duration": 1.0, "texture": SubResource("walk21")}, {"duration": 1.0, "texture": SubResource("walk22")}, {"duration": 1.0, "texture": SubResource("walk23")}, {"duration": 1.0, "texture": SubResource("walk24")}, {"duration": 1.0, "texture": SubResource("walk25")}, {"duration": 1.0, "texture": SubResource("walk26")}, {"duration": 1.0, "texture": SubResource("walk27")}, {"duration": 1.0, "texture": SubResource("walk28")}, {"duration": 1.0, "texture": SubResource("walk29")}, {"duration": 1.0, "texture": SubResource("walk30")}, {"duration": 1.0, "texture": SubResource("walk31")}], "loop": true, "name": &"walk", "speed": 40.0}, {"frames": [{"duration": 1.0, "texture": SubResource("jump0")}, {"duration": 1.0, "texture": SubResource("jump1")}, {"duration": 1.0, "texture": SubResource("jump2")}, {"duration": 1.0, "texture": SubResource("jump3")}, {"duration": 1.0, "texture": SubResource("jump4")}, {"duration": 1.0, "texture": SubResource("jump5")}, {"duration": 1.0, "texture": SubResource("jump6")}, {"duration": 1.0, "texture": SubResource("jump7")}], "loop": false, "name": &"jump", "speed": 10.0}]
